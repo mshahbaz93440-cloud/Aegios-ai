@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local secrets and agent state
+backend/.env
+endpoint-agent/config/agent.json
+endpoint-agent/data/
+.aegis-pids.json
+
+# Node / Next
+node_modules/
+.next/
+out/
+
+# Runtime data
+backend/data/*.db
+backend/logs/
+*.log
+
+.pytest_cache/
+*.tsbuildinfo
